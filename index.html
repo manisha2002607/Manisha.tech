@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Er. Manisha Chaudhari | Robotics Engineer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth}
+
+body{background:#0f172a;color:#f1f5f9}
+
+/* NAVBAR */
+header{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:#020617;
+z-index:1000
+}
+
+.logo{font-size:20px;font-weight:600;color:#38bdf8}
+
+nav a{
+margin-left:28px;
+color:#f1f5f9;
+text-decoration:none;
+font-size:14px;
+position:relative
+}
+
+nav a:after{
+content:'';
+position:absolute;
+left:0;
+bottom:-6px;
+width:0;
+height:2px;
+background:#38bdf8;
+transition:.3s
+}
+
+nav a:hover:after{width:100%}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px
+}
+
+.hero img{
+width:170px;
+border-radius:50%;
+border:5px solid #38bdf8;
+margin-top:25px
+}
+
+.hero h1{font-size:42px;margin-top:15px}
+
+.typing{
+margin-top:10px;
+color:#38bdf8;
+font-size:18px
+}
+
+.hero-buttons{
+margin-top:25px
+}
+
+.btn{
+padding:12px 26px;
+border-radius:6px;
+text-decoration:none;
+margin:6px;
+display:inline-block
+}
+
+.btn-primary{background:#2563eb;color:white}
+.btn-outline{border:1px solid #38bdf8;color:#38bdf8}
+
+/* SECTIONS */
+section{padding:100px 10%;text-align:center}
+
+h2{font-size:34px;margin-bottom:25px;color:#38bdf8}
+
+/* ABOUT */
+.about p{max-width:750px;margin:auto;line-height:1.7;opacity:.9}
+
+/* SERVICES */
+.services-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:40px
+}
+
+.service-card{
+background:#1e293b;
+padding:30px;
+border-radius:10px;
+transition:.3s
+}
+
+.service-card:hover{transform:translateY(-8px);background:#2563eb}
+
+/* SKILLS */
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+gap:20px;
+margin-top:40px
+}
+
+.skill-card{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+transition:.3s
+}
+
+.skill-card:hover{transform:translateY(-8px);background:#2563eb}
+
+/* EXPERIENCE */
+.timeline{
+max-width:750px;
+margin:auto;
+text-align:left;
+border-left:3px solid #38bdf8;
+padding-left:25px
+}
+
+.timeline-item{margin-bottom:35px;position:relative}
+
+.timeline-item:before{
+content:'';
+width:16px;
+height:16px;
+background:#38bdf8;
+border-radius:50%;
+position:absolute;
+left:-34px;
+top:6px
+}
+
+.timeline-item span{font-size:13px;color:#94a3b8}
+
+/* PROJECTS */
+.projects{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+margin-top:30px
+}
+
+.project-card{
+background:#1e293b;
+padding:25px;
+width:280px;
+border-radius:10px;
+transition:.3s
+}
+
+.project-card:hover{transform:translateY(-10px)}
+
+/* CERTIFICATES */
+.cert-grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+margin-top:30px
+}
+
+.cert-grid img{
+width:220px;
+border-radius:8px
+}
+
+/* CONTACT */
+.contact-box{max-width:600px;margin:auto}
+
+form{
+margin-top:20px;
+display:flex;
+flex-direction:column;
+gap:12px
+}
+
+input,textarea{
+padding:12px;
+border:none;
+border-radius:6px
+}
+
+button{
+padding:12px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+background:#020617
+}
+
+/* MOBILE */
+@media(max-width:700px){
+nav{display:none}
+.hero h1{font-size:30px}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Manisha Porfolio</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#skills">Skills</a>
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#certificates">Certificates</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<h1>Er. Manisha Chaudhari</h1>
+<div class="typing" id="typing"></div>
+<img src="Profile.jpg.png">
+
+<div class="hero-buttons">
+<a href="#contact" class="btn btn-primary">Get In Touch</a>
+<a href="Profile1.pdf" download class="btn btn-outline">Download Resume</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+<h2>About Me</h2>
+<p>
+Robotics Field Engineer and IT Trainer with experience in Robotics, Programming, IoT and Networking technologies. I have trained students in technical subjects and worked as Technical Support Engineer solving real world IT issues. I enjoy building robotics systems and smart IoT solutions.
+</p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2>Services</h2>
+
+<div class="services-grid">
+
+<div class="service-card">
+<h3>Robotics Projects</h3>
+<p>Design and development of robotics systems using Arduino, sensors and automation.</p>
+</div>
+
+<div class="service-card">
+<h3>IoT Development</h3>
+<p>Smart devices and automation systems using IoT technology.</p>
+</div>
+
+<div class="service-card">
+<h3>Python Development</h3>
+<p>Automation scripts and applications using Python.</p>
+</div>
+
+<div class="service-card">
+<h3>Technical Training</h3>
+<p>Training students on programming, networking and IT skills.</p>
+</div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>Technical Skills</h2>
+
+<div class="skills-grid">
+<div class="skill-card">C Programming</div>
+<div class="skill-card">C++</div>
+<div class="skill-card">Python</div>
+<div class="skill-card">ArduinO </div>
+<div class="skill-card">IoT</div>
+<div class="skill-card">Networking</div>
+<div class="skill-card">CCNA</div>
+<div class="skill-card">VMware</div>
+<div class="skill-card">HTML</div>
+<div class="skill-card">CSS</div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+<h2>Professional Experience</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Robotics Field Engineer</h3>
+<p>Kamarta Robotics Technology & Automation Pvt Ltd</p>
+<span>September 2025 - Present</span>
+</div>
+
+<div class="timeline-item">
+<h3>Technical Support Engineer</h3>
+<p>1 Year experience solving system and software issues.</p>
+</div>
+
+<div class="timeline-item">
+<h3>Technical Session Trainer</h3>
+<p>Conducted technical training sessions for students.</p>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="project-card">
+<h3>Story Telling Robot</h3>
+<p>AI powered robot for storytelling and learning.</p>
+</div>
+
+<div class="project-card">
+<h3>IoT Smart Helmet</h3>
+<p>Safety monitoring helmet for mining workers.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+<h2>Certificates</h2>
+
+<div class="cert-grid">
+<img src="cert1.jpg.png">
+<img src="cert2.jpg.png">
+<img src="cert3.jpg.png">
+</div>
+
+</section>
+
+<!-- YOUTUBE -->
+<section id="videos">
+<h2>YouTube Learning Videos</h2>
+<p>Some learning sessions.</p>
+
+<div class="projects">
+
+<div class="project-card">
+<h3>Demo1</h3>
+<iframe width="100%" height="180" src="https://www.youtube.com/embed/UYT9_s4rkYc" title="YouTube video" frameborder="0" allowfullscreen></iframe>
+</div>
+
+<div class="project-card">
+<h3>Demo2</h3>
+<iframe width="100%" height="180" src="https://www.youtube.com/embed/48Jpqo30_u4" title="YouTube video" frameborder="0" allowfullscreen></iframe>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Me</h2>
+
+<div class="contact-box">
+
+<p>📧 Email: <a href="mailto:chaudharimanisha98771@gmail.com" style="color:#38bdf8">chaudharimanisha98771@gmail.com</a></p>
+
+<p>📞 Phone: 7821908543</p>
+
+<p>💼 LinkedIn: <a href="https://www.linkedin.com/in/manisha-chaudhari-b-tech-23550b270" target="_blank" style="color:#38bdf8">View My LinkedIn Profile</a></p>
+
+<p>▶ YouTube Channel: <a href="http://www.youtube.com/@manishachaudhari6482" target="_blank" style="color:#38bdf8">Visit My Channel</a></p>
+
+<form action="https://formspree.io/f/xaqpwrrn" method="POST">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="email" name="email" placeholder="Your Email" required>
+<textarea name="message" rows="4" placeholder="Project Details"></textarea>
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Manisha Chaudhari | Robotics Engineer | IT Trainer</p>
+</footer>
+
+<script>
+
+const words=[
+"Robotics Engineer",
+"IT Trainer",
+"Technical Support Engineer",
+"Python Developer",
+"IoT Developer"
+]
+
+let i=0
+let j=0
+let current=''
+let deleting=false
+
+function type(){
+current=words[i]
+
+if(deleting){j--}else{j++}
+
+document.getElementById("typing").textContent=current.slice(0,j)
+
+if(!deleting && j===current.length){
+deleting=true
+setTimeout(type,1200)
+return
+}
+
+if(deleting && j===0){
+deleting=false
+i++
+if(i===words.length)i=0
+}
+
+setTimeout(type,deleting?50:100)
+}
+
+type()
+
+</script>
+
+</body>
+</html>
